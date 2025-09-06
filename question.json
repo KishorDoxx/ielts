@@ -1,0 +1,183 @@
+[
+    {
+      "id": 1,
+      "topic": "IELTS Basics",
+      "difficulty": "easy",
+      "question": "What is the highest overall band score possible in IELTS?",
+      "options": ["8.5", "9.0", "10.0", "7.5"],
+      "correct_answer": 1,
+      "explanation": "The IELTS test is scored on a scale from 0 to 9.0."
+    },
+    {
+      "id": 2,
+      "topic": "IELTS Format",
+      "difficulty": "easy",
+      "question": "How many sections are there in the IELTS test?",
+      "options": ["2", "3", "4", "5"],
+      "correct_answer": 2,
+      "explanation": "The IELTS test has four sections: Listening, Reading, Writing, and Speaking."
+    },
+    {
+      "id": 3,
+      "topic": "Listening",
+      "difficulty": "medium",
+      "question": "How many recordings are played in the IELTS Listening test?",
+      "options": ["2", "3", "4", "5"],
+      "correct_answer": 2,
+      "explanation": "The Listening test has 4 recordings with different accents and contexts."
+    },
+    {
+      "id": 4,
+      "topic": "Reading",
+      "difficulty": "easy",
+      "question": "How many passages are included in the IELTS Academic Reading test?",
+      "options": ["2", "3", "4", "5"],
+      "correct_answer": 1,
+      "explanation": "The IELTS Academic Reading test consists of 3 passages."
+    },
+    {
+      "id": 5,
+      "topic": "Writing",
+      "difficulty": "medium",
+      "question": "In IELTS Academic Writing Task 1, what type of response is required?",
+      "options": ["Letter writing", "Describing visual data", "Essay writing", "Story writing"],
+      "correct_answer": 1,
+      "explanation": "Task 1 requires describing graphs, charts, tables, or diagrams."
+    },
+    {
+      "id": 6,
+      "topic": "Writing",
+      "difficulty": "medium",
+      "question": "What is the minimum word limit for IELTS Writing Task 2?",
+      "options": ["150 words", "200 words", "250 words", "300 words"],
+      "correct_answer": 2,
+      "explanation": "Task 2 requires at least 250 words for a well-developed essay."
+    },
+    {
+      "id": 7,
+      "topic": "Speaking",
+      "difficulty": "easy",
+      "question": "How many parts does the IELTS Speaking test have?",
+      "options": ["1", "2", "3", "4"],
+      "correct_answer": 2,
+      "explanation": "The Speaking test has 3 parts: introduction, cue card, and discussion."
+    },
+    {
+      "id": 8,
+      "topic": "IELTS Scoring",
+      "difficulty": "easy",
+      "question": "Which band score is usually required for admission to top universities abroad?",
+      "options": ["5.0–5.5", "6.0–6.5", "7.0–7.5", "4.5–5.0"],
+      "correct_answer": 2,
+      "explanation": "Most top universities require IELTS 7.0 or above."
+    },
+    {
+      "id": 9,
+      "topic": "IELTS General vs Academic",
+      "difficulty": "medium",
+      "question": "Which IELTS version is generally required for student visas?",
+      "options": ["General Training", "Academic", "Either version", "Business English"],
+      "correct_answer": 1,
+      "explanation": "Academic IELTS is usually required for higher education abroad."
+    },
+    {
+      "id": 10,
+      "topic": "Study Abroad",
+      "difficulty": "medium",
+      "question": "Which of the following documents is often required along with IELTS for university applications?",
+      "options": ["Bank statement", "Medical prescription", "Driving license", "Airline ticket"],
+      "correct_answer": 0,
+      "explanation": "Financial proof is often needed to show the ability to fund studies."
+    },
+    {
+      "id": 11,
+      "topic": "IELTS Speaking",
+      "difficulty": "easy",
+      "question": "How long does the IELTS Speaking test usually last?",
+      "options": ["5 minutes", "11–14 minutes", "20 minutes", "30 minutes"],
+      "correct_answer": 1,
+      "explanation": "The Speaking test lasts 11–14 minutes."
+    },
+    {
+      "id": 12,
+      "topic": "Listening Skills",
+      "difficulty": "medium",
+      "question": "In IELTS Listening, are the recordings played more than once?",
+      "options": ["Yes", "No", "Depends on the examiner", "Only in Task 1"],
+      "correct_answer": 1,
+      "explanation": "Each recording is played only once."
+    },
+    {
+      "id": 13,
+      "topic": "Reading Strategies",
+      "difficulty": "medium",
+      "question": "Which is the BEST strategy for IELTS Reading?",
+      "options": ["Read every word slowly", "Skim and scan for keywords", "Memorize answers", "Ignore headings"],
+      "correct_answer": 1,
+      "explanation": "Skimming and scanning help save time in the Reading test."
+    },
+    {
+      "id": 14,
+      "topic": "Writing Task 1",
+      "difficulty": "medium",
+      "question": "Which is NOT expected in IELTS Academic Writing Task 1?",
+      "options": ["Comparisons", "Trends", "Opinions", "Summarizing data"],
+      "correct_answer": 2,
+      "explanation": "Task 1 requires description, not personal opinions."
+    },
+    {
+      "id": 15,
+      "topic": "Writing Task 2",
+      "difficulty": "medium",
+      "question": "Which type of essay is common in IELTS Writing Task 2?",
+      "options": ["Narrative essay", "Opinion essay", "Poetry", "Short story"],
+      "correct_answer": 1,
+      "explanation": "Task 2 often requires giving and justifying an opinion."
+    },
+    {
+      "id": 16,
+      "topic": "IELTS Band Descriptors",
+      "difficulty": "medium",
+      "question": "Which is NOT an IELTS Writing band descriptor?",
+      "options": ["Task achievement", "Coherence and cohesion", "Lexical resource", "Presentation skills"],
+      "correct_answer": 3,
+      "explanation": "Presentation skills are not part of IELTS marking criteria."
+    },
+    {
+      "id": 17,
+      "topic": "IELTS Speaking",
+      "difficulty": "medium",
+      "question": "What is the purpose of Part 2 in the IELTS Speaking test?",
+      "options": ["General introduction", "Cue card speech for 1–2 minutes", "Discussion on abstract topics", "Grammar test"],
+      "correct_answer": 1,
+      "explanation": "Part 2 requires speaking on a topic from a cue card."
+    },
+    {
+      "id": 18,
+      "topic": "IELTS Results",
+      "difficulty": "easy",
+      "question": "How long are IELTS scores valid?",
+      "options": ["1 year", "2 years", "3 years", "5 years"],
+      "correct_answer": 1,
+      "explanation": "IELTS scores are valid for 2 years."
+    },
+    {
+      "id": 19,
+      "topic": "IELTS Preparation",
+      "difficulty": "easy",
+      "question": "Which is the MOST effective way to improve IELTS Speaking?",
+      "options": ["Memorize model answers", "Practice speaking English daily", "Avoid speaking until test day", "Read grammar books only"],
+      "correct_answer": 1,
+      "explanation": "Regular speaking practice builds fluency and confidence."
+    },
+    {
+      "id": 20,
+      "topic": "Abroad Studies",
+      "difficulty": "medium",
+      "question": "Which IELTS band score is usually required for visa processing in English-speaking countries?",
+      "options": ["4.0–4.5", "5.0–5.5", "6.0 or higher", "Any score"],
+      "correct_answer": 2,
+      "explanation": "Most visas require IELTS 6.0 or above."
+    }
+  ]
+  
